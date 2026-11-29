@@ -1,0 +1,1642 @@
+[
+ {
+  "group": "origins",
+  "title": "三公九卿",
+  "site": "wiki",
+  "file": "corpus/origins/三公九卿.md",
+  "chars": 4769,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "丞相",
+  "site": "wiki",
+  "file": "corpus/origins/丞相.md",
+  "chars": 3878,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "御史大夫",
+  "site": "wiki",
+  "file": "corpus/origins/御史大夫.md",
+  "chars": 569,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "尚书台",
+  "site": "wiki",
+  "file": "corpus/origins/尚书台.md",
+  "chars": 4171,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "尚书令",
+  "site": "wiki",
+  "file": "corpus/origins/尚书令.md",
+  "chars": 4171,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "尚书仆射",
+  "site": "wiki",
+  "file": "corpus/origins/尚书仆射.md",
+  "chars": 4966,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "中书监",
+  "site": "wiki",
+  "file": "corpus/origins/中书监.md",
+  "chars": 935,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "中书令",
+  "site": "wiki",
+  "file": "corpus/origins/中书令.md",
+  "chars": 4220,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "侍中",
+  "site": "wiki",
+  "file": "corpus/origins/侍中.md",
+  "chars": 8098,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "门下省",
+  "site": "wiki",
+  "file": "corpus/origins/门下省.md",
+  "chars": 1432,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "中书省",
+  "site": "wiki",
+  "file": "corpus/origins/中书省.md",
+  "chars": 3130,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "尚书省",
+  "site": "wiki",
+  "file": "corpus/origins/尚书省.md",
+  "chars": 3324,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "北周六官",
+  "site": "wiki",
+  "file": "corpus/origins/北周六官.md",
+  "chars": 1296,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "隋文帝",
+  "site": "wiki",
+  "file": "corpus/origins/隋文帝.md",
+  "chars": 10360,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "隋炀帝",
+  "site": "wiki",
+  "file": "corpus/origins/隋炀帝.md",
+  "chars": 14414,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "九品中正制",
+  "site": "wiki",
+  "file": "corpus/origins/九品中正制.md",
+  "chars": 1958,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "宰相",
+  "site": "wiki",
+  "file": "corpus/origins/宰相.md",
+  "chars": 6310,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "三公",
+  "site": "wiki",
+  "file": "corpus/origins/三公.md",
+  "chars": 1147,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "九卿",
+  "site": "wiki",
+  "file": "corpus/origins/九卿.md",
+  "chars": 2074,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "汉朝",
+  "site": "wiki",
+  "file": "corpus/origins/汉朝.md",
+  "chars": 55665,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "魏晋南北朝",
+  "site": "wiki",
+  "file": "corpus/origins/魏晋南北朝.md",
+  "chars": 6033,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "南北朝",
+  "site": "wiki",
+  "file": "corpus/origins/南北朝.md",
+  "chars": 47979,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "隋朝",
+  "site": "wiki",
+  "file": "corpus/origins/隋朝.md",
+  "chars": 38902,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "录尚书事",
+  "site": "wiki",
+  "file": "corpus/origins/录尚书事.md",
+  "chars": 1694,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "三省六部",
+  "site": "wiki",
+  "file": "corpus/tang/三省六部.md",
+  "chars": 3071,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "政事堂",
+  "site": "wiki",
+  "file": "corpus/tang/政事堂.md",
+  "chars": 780,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "同中书门下平章事",
+  "site": "wiki",
+  "file": "corpus/tang/同中书门下平章事.md",
+  "chars": 7666,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "中书舍人",
+  "site": "wiki",
+  "file": "corpus/tang/中书舍人.md",
+  "chars": 2133,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "给事中",
+  "site": "wiki",
+  "file": "corpus/tang/给事中.md",
+  "chars": 1209,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "谏议大夫",
+  "site": "wiki",
+  "file": "corpus/tang/谏议大夫.md",
+  "chars": 627,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "补阙",
+  "site": "wiki",
+  "file": "corpus/tang/补阙.md",
+  "chars": 453,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "吏部",
+  "site": "wiki",
+  "file": "corpus/tang/吏部.md",
+  "chars": 2032,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "礼部",
+  "site": "wiki",
+  "file": "corpus/tang/礼部.md",
+  "chars": 3577,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "兵部",
+  "site": "wiki",
+  "file": "corpus/tang/兵部.md",
+  "chars": 2150,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "刑部",
+  "site": "wiki",
+  "file": "corpus/tang/刑部.md",
+  "chars": 2273,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "工部",
+  "site": "wiki",
+  "file": "corpus/tang/工部.md",
+  "chars": 2256,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "吏部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/吏部尚书.md",
+  "chars": 703,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "户部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/户部尚书.md",
+  "chars": 1102,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "礼部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/礼部尚书.md",
+  "chars": 1085,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "兵部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/兵部尚书.md",
+  "chars": 1829,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "刑部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/刑部尚书.md",
+  "chars": 1159,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "工部尚书",
+  "site": "wiki",
+  "file": "corpus/tang/工部尚书.md",
+  "chars": 382,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "侍郎",
+  "site": "wiki",
+  "file": "corpus/tang/侍郎.md",
+  "chars": 753,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "郎中",
+  "site": "wiki",
+  "file": "corpus/tang/郎中.md",
+  "chars": 583,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "员外郎",
+  "site": "wiki",
+  "file": "corpus/tang/员外郎.md",
+  "chars": 1146,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "九寺",
+  "site": "wiki",
+  "file": "corpus/tang/九寺.md",
+  "chars": 1039,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "五监",
+  "site": "wiki",
+  "file": "corpus/tang/五监.md",
+  "chars": 1008,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "太常寺",
+  "site": "wiki",
+  "file": "corpus/tang/太常寺.md",
+  "chars": 1736,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "光禄寺",
+  "site": "wiki",
+  "file": "corpus/tang/光禄寺.md",
+  "chars": 1616,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "卫尉寺",
+  "site": "wiki",
+  "file": "corpus/tang/卫尉寺.md",
+  "chars": 321,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "宗正寺",
+  "site": "wiki",
+  "file": "corpus/tang/宗正寺.md",
+  "chars": 571,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "太仆寺",
+  "site": "wiki",
+  "file": "corpus/tang/太仆寺.md",
+  "chars": 1007,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "大理寺",
+  "site": "wiki",
+  "file": "corpus/tang/大理寺.md",
+  "chars": 2154,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "鸿胪寺",
+  "site": "wiki",
+  "file": "corpus/tang/鸿胪寺.md",
+  "chars": 1634,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "司农寺",
+  "site": "wiki",
+  "file": "corpus/tang/司农寺.md",
+  "chars": 387,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "太府寺",
+  "site": "wiki",
+  "file": "corpus/tang/太府寺.md",
+  "chars": 413,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "国子监",
+  "site": "wiki",
+  "file": "corpus/tang/国子监.md",
+  "chars": 5789,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "少府监",
+  "site": "wiki",
+  "file": "corpus/tang/少府监.md",
+  "chars": 1514,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "都水监",
+  "site": "wiki",
+  "file": "corpus/tang/都水监.md",
+  "chars": 689,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "御史台",
+  "site": "wiki",
+  "file": "corpus/tang/御史台.md",
+  "chars": 1194,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "御史大夫",
+  "site": "wiki",
+  "file": "corpus/tang/御史大夫.md",
+  "chars": 569,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "监察御史",
+  "site": "wiki",
+  "file": "corpus/tang/监察御史.md",
+  "chars": 3720,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "秘书省",
+  "site": "wiki",
+  "file": "corpus/tang/秘书省.md",
+  "chars": 1205,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "殿中省",
+  "site": "wiki",
+  "file": "corpus/tang/殿中省.md",
+  "chars": 690,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "内侍省",
+  "site": "wiki",
+  "file": "corpus/tang/内侍省.md",
+  "chars": 2363,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "官品",
+  "site": "wiki",
+  "file": "corpus/tang/官品.md",
+  "chars": 3394,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "散官",
+  "site": "wiki",
+  "file": "corpus/tang/散官.md",
+  "chars": 32935,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "勋官",
+  "site": "wiki",
+  "file": "corpus/tang/勋官.md",
+  "chars": 1612,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "爵位",
+  "site": "wiki",
+  "file": "corpus/tang/爵位.md",
+  "chars": 1429,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "唐六典",
+  "site": "wiki",
+  "file": "corpus/tang/唐六典.md",
+  "chars": 1470,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "通典",
+  "site": "wiki",
+  "file": "corpus/tang/通典.md",
+  "chars": 3509,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "唐会要",
+  "site": "wiki",
+  "file": "corpus/tang/唐会要.md",
+  "chars": 505,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "文献通考",
+  "site": "wiki",
+  "file": "corpus/tang/文献通考.md",
+  "chars": 4078,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "旧唐书",
+  "site": "wiki",
+  "file": "corpus/tang/旧唐书.md",
+  "chars": 11015,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "新唐书",
+  "site": "wiki",
+  "file": "corpus/tang/新唐书.md",
+  "chars": 11605,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "资治通鉴",
+  "site": "wiki",
+  "file": "corpus/tang/资治通鉴.md",
+  "chars": 35102,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "贞观之治",
+  "site": "wiki",
+  "file": "corpus/tang/贞观之治.md",
+  "chars": 4616,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "开元盛世",
+  "site": "wiki",
+  "file": "corpus/tang/开元盛世.md",
+  "chars": 1835,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "节度使",
+  "site": "wiki",
+  "file": "corpus/tang/节度使.md",
+  "chars": 3260,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "三司使",
+  "site": "wiki",
+  "file": "corpus/tang/三司使.md",
+  "chars": 905,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "科举",
+  "site": "wiki",
+  "file": "corpus/tang/科举.md",
+  "chars": 19698,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "均田制",
+  "site": "wiki",
+  "file": "corpus/tang/均田制.md",
+  "chars": 4462,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "租庸调制",
+  "site": "wiki",
+  "file": "corpus/tang/租庸调制.md",
+  "chars": 1447,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "府兵制",
+  "site": "wiki",
+  "file": "corpus/tang/府兵制.md",
+  "chars": 2337,
+  "status": "ok"
+ },
+ {
+  "group": "tang",
+  "title": "唐朝官制",
+  "site": "wiki",
+  "file": "corpus/tang/唐朝官制.md",
+  "chars": 5384,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "五代十国",
+  "site": "wiki",
+  "file": "corpus/transition/五代十国.md",
+  "chars": 66234,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "北宋",
+  "site": "wiki",
+  "file": "corpus/transition/北宋.md",
+  "chars": 19538,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "参知政事",
+  "site": "wiki",
+  "file": "corpus/transition/参知政事.md",
+  "chars": 5718,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "枢密院",
+  "site": "wiki",
+  "file": "corpus/transition/枢密院.md",
+  "chars": 2699,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "三司",
+  "site": "wiki",
+  "file": "corpus/transition/三司.md",
+  "chars": 631,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "元朝",
+  "site": "wiki",
+  "file": "corpus/transition/元朝.md",
+  "chars": 62186,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "行中书省",
+  "site": "wiki",
+  "file": "corpus/transition/行中书省.md",
+  "chars": 2567,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "明朝",
+  "site": "wiki",
+  "file": "corpus/transition/明朝.md",
+  "chars": 51781,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "胡惟庸",
+  "site": "wiki",
+  "file": "corpus/transition/胡惟庸.md",
+  "chars": 2802,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "明朝内阁",
+  "site": "wiki",
+  "file": "corpus/transition/明朝内阁.md",
+  "chars": 8275,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "六部",
+  "site": "wiki",
+  "file": "corpus/transition/六部.md",
+  "chars": 1589,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "清朝",
+  "site": "wiki",
+  "file": "corpus/transition/清朝.md",
+  "chars": 150592,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "军机处",
+  "site": "wiki",
+  "file": "corpus/transition/军机处.md",
+  "chars": 6359,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "总理各国事务衙门",
+  "site": "wiki",
+  "file": "corpus/transition/总理各国事务衙门.md",
+  "chars": 6566,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "清末新政",
+  "site": "wiki",
+  "file": "corpus/transition/清末新政.md",
+  "chars": 13565,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "中华民国",
+  "site": "wiki",
+  "file": "corpus/transition/中华民国.md",
+  "chars": 53746,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "中华民国政府",
+  "site": "wiki",
+  "file": "corpus/transition/中华民国政府.md",
+  "chars": 15550,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "中国政治制度史",
+  "site": "wiki",
+  "file": "corpus/transition/中国政治制度史.md",
+  "chars": 8349,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "中央集权",
+  "site": "wiki",
+  "file": "corpus/transition/中央集权.md",
+  "chars": 6854,
+  "status": "ok"
+ },
+ {
+  "group": "transition",
+  "title": "君主专制",
+  "site": "wiki",
+  "file": "corpus/transition/君主专制.md",
+  "chars": 13319,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "律令制",
+  "site": "wiki",
+  "file": "corpus/inspiration/律令制.md",
+  "chars": 2155,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "日本律令制",
+  "site": "wiki",
+  "file": "corpus/inspiration/日本律令制.md",
+  "chars": 2874,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "二官八省",
+  "site": "wiki",
+  "file": "corpus/inspiration/二官八省.md",
+  "chars": 6728,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "朝鲜王朝",
+  "site": "wiki",
+  "file": "corpus/inspiration/朝鲜王朝.md",
+  "chars": 31130,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "中国历代政治得失",
+  "site": "wiki",
+  "file": "corpus/inspiration/中国历代政治得失.md",
+  "chars": 628,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "钱穆",
+  "site": "wiki",
+  "file": "corpus/inspiration/钱穆.md",
+  "chars": 17777,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "严耕望",
+  "site": "wiki",
+  "file": "corpus/inspiration/严耕望.md",
+  "chars": 1699,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "陈寅恪",
+  "site": "wiki",
+  "file": "corpus/inspiration/陈寅恪.md",
+  "chars": 16869,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "唐代政治史述论稿",
+  "site": "wiki",
+  "file": "corpus/inspiration/唐代政治史述论稿.md",
+  "chars": 2209,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "分权制衡",
+  "site": "wiki",
+  "file": "corpus/inspiration/分权制衡.md",
+  "chars": 19358,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "三权分立",
+  "site": "wiki",
+  "file": "corpus/inspiration/三权分立.md",
+  "chars": 19358,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "官僚制",
+  "site": "wiki",
+  "file": "corpus/inspiration/官僚制.md",
+  "chars": 4857,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "新公共管理",
+  "site": "wiki",
+  "file": "corpus/inspiration/新公共管理.md",
+  "chars": 500,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "事业部制",
+  "site": "wiki",
+  "file": "corpus/inspiration/事业部制.md",
+  "chars": 850,
+  "status": "ok"
+ },
+ {
+  "group": "classics",
+  "title": "唐六典",
+  "site": "source",
+  "file": "corpus/classics/唐六典.md",
+  "chars": 1057,
+  "status": "ok"
+ },
+ {
+  "group": "classics",
+  "title": "通典",
+  "site": "source",
+  "file": "corpus/classics/通典.md",
+  "chars": 6786,
+  "status": "ok"
+ },
+ {
+  "group": "classics",
+  "title": "唐會要",
+  "site": "source",
+  "file": "corpus/classics/唐會要.md",
+  "chars": 3854,
+  "status": "ok"
+ },
+ {
+  "group": "classics",
+  "title": "新唐書/卷046",
+  "site": "source",
+  "file": "corpus/classics/新唐書_卷046.md",
+  "chars": 11672,
+  "status": "ok"
+ },
+ {
+  "group": "classics",
+  "title": "文獻通考",
+  "site": "source",
+  "file": "corpus/classics/文獻通考.md",
+  "chars": 11005,
+  "status": "ok"
+ },
+ {
+  "group": "origins",
+  "title": "官制",
+  "site": "wiki",
+  "file": "corpus/origins/官制.md",
+  "chars": 539,
+  "status": "ok"
+ },
+ {
+  "group": "inspiration",
+  "title": "文官",
+  "site": "wiki",
+  "file": "corpus/inspiration/文官.md",
+  "chars": 318,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷01",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷01.md",
+  "chars": 10191,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷02",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷02.md",
+  "chars": 16500,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷03",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷03.md",
+  "chars": 16532,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷04",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷04.md",
+  "chars": 16636,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷05",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷05.md",
+  "chars": 10811,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷06",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷06.md",
+  "chars": 14940,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷07",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷07.md",
+  "chars": 9617,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷08",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷08.md",
+  "chars": 13303,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷09",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷09.md",
+  "chars": 9051,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷10",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷10.md",
+  "chars": 9432,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷11",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷11.md",
+  "chars": 8141,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷12",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷12.md",
+  "chars": 11260,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷13",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷13.md",
+  "chars": 5172,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷14",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷14.md",
+  "chars": 17354,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷15",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷15.md",
+  "chars": 5499,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷16",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷16.md",
+  "chars": 7543,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷17",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷17.md",
+  "chars": 8544,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷18",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷18.md",
+  "chars": 6401,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷19",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷19.md",
+  "chars": 6750,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷20",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷20.md",
+  "chars": 6784,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷21",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷21.md",
+  "chars": 5618,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷22",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷22.md",
+  "chars": 8455,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷23",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷23.md",
+  "chars": 6704,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷24",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷24.md",
+  "chars": 7393,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷25",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷25.md",
+  "chars": 6299,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷26",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷26.md",
+  "chars": 9923,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷27",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷27.md",
+  "chars": 5556,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷28",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷28.md",
+  "chars": 5217,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷29",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷29.md",
+  "chars": 5254,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tangliudian",
+  "title": "唐六典/卷30",
+  "site": "source",
+  "file": "corpus/raw_tangliudian/唐六典_卷30.md",
+  "chars": 11520,
+  "status": "ok"
+ },
+ {
+  "group": "raw_jiutangshu",
+  "title": "舊唐書/卷42",
+  "site": "source",
+  "file": "corpus/raw_jiutangshu/舊唐書_卷42.md",
+  "chars": 17212,
+  "status": "ok"
+ },
+ {
+  "group": "raw_jiutangshu",
+  "title": "舊唐書/卷43",
+  "site": "source",
+  "file": "corpus/raw_jiutangshu/舊唐書_卷43.md",
+  "chars": 28386,
+  "status": "ok"
+ },
+ {
+  "group": "raw_jiutangshu",
+  "title": "舊唐書/卷44",
+  "site": "source",
+  "file": "corpus/raw_jiutangshu/舊唐書_卷44.md",
+  "chars": 34832,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷019",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷019.md",
+  "chars": 18921,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷020",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷020.md",
+  "chars": 13366,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷021",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷021.md",
+  "chars": 24244,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷022",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷022.md",
+  "chars": 17490,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷023",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷023.md",
+  "chars": 14650,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷024",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷024.md",
+  "chars": 13307,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷025",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷025.md",
+  "chars": 15801,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tongdian",
+  "title": "通典/卷026",
+  "site": "source",
+  "file": "corpus/raw_tongdian/通典_卷026.md",
+  "chars": 13499,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tanghuiyao",
+  "title": "唐會要/卷057",
+  "site": "source",
+  "file": "corpus/raw_tanghuiyao/唐會要_卷057.md",
+  "chars": 12252,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tanghuiyao",
+  "title": "唐會要/卷058",
+  "site": "source",
+  "file": "corpus/raw_tanghuiyao/唐會要_卷058.md",
+  "chars": 10730,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tanghuiyao",
+  "title": "唐會要/卷059",
+  "site": "source",
+  "file": "corpus/raw_tanghuiyao/唐會要_卷059.md",
+  "chars": 14183,
+  "status": "ok"
+ },
+ {
+  "group": "raw_tanghuiyao",
+  "title": "唐會要/卷060",
+  "site": "source",
+  "file": "corpus/raw_tanghuiyao/唐會要_卷060.md",
+  "chars": 11273,
+  "status": "ok"
+ },
+ {
+  "group": "raw_xintangshu",
+  "title": "新唐書/卷046",
+  "site": "source",
+  "file": "corpus/raw_xintangshu/新唐書_卷046.md",
+  "chars": 12875,
+  "status": "ok"
+ },
+ {
+  "group": "raw_xintangshu",
+  "title": "新唐書/卷047",
+  "site": "source",
+  "file": "corpus/raw_xintangshu/新唐書_卷047.md",
+  "chars": 13525,
+  "status": "ok"
+ },
+ {
+  "group": "raw_xintangshu",
+  "title": "新唐書/卷048",
+  "site": "source",
+  "file": "corpus/raw_xintangshu/新唐書_卷048.md",
+  "chars": 22023,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷161",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷161.md",
+  "chars": 15382,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷162",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷162.md",
+  "chars": 18573,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷163",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷163.md",
+  "chars": 21325,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷164",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷164.md",
+  "chars": 15580,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷165",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷165.md",
+  "chars": 14193,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷166",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷166.md",
+  "chars": 12533,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷167",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷167.md",
+  "chars": 18202,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷168",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷168.md",
+  "chars": 18695,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷169",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷169.md",
+  "chars": 19671,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷170",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷170.md",
+  "chars": 15056,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷171",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷171.md",
+  "chars": 16439,
+  "status": "ok"
+ },
+ {
+  "group": "raw_songshi",
+  "title": "宋史/卷172",
+  "site": "source",
+  "file": "corpus/raw_songshi/宋史_卷172.md",
+  "chars": 16595,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷085",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷085.md",
+  "chars": 19668,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷086",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷086.md",
+  "chars": 16322,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷087",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷087.md",
+  "chars": 16221,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷088",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷088.md",
+  "chars": 13973,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷089",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷089.md",
+  "chars": 16128,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷090",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷090.md",
+  "chars": 13665,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷091",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷091.md",
+  "chars": 11410,
+  "status": "ok"
+ },
+ {
+  "group": "raw_yuanshi",
+  "title": "元史/卷092",
+  "site": "source",
+  "file": "corpus/raw_yuanshi/元史_卷092.md",
+  "chars": 13004,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷114",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷114.md",
+  "chars": 22863,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷115",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷115.md",
+  "chars": 23420,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷116",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷116.md",
+  "chars": 17871,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷117",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷117.md",
+  "chars": 38925,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷118",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷118.md",
+  "chars": 16439,
+  "status": "ok"
+ },
+ {
+  "group": "raw_qingshigao",
+  "title": "清史稿/卷119",
+  "site": "source",
+  "file": "corpus/raw_qingshigao/清史稿_卷119.md",
+  "chars": 21435,
+  "status": "ok"
+ },
+ {
+  "group": "raw_mingzhi",
+  "title": "明史/卷72",
+  "site": "source",
+  "file": "corpus/raw_mingzhi/明史_卷72.md",
+  "chars": 21581,
+  "status": "ok"
+ },
+ {
+  "group": "raw_mingzhi",
+  "title": "明史/卷73",
+  "site": "source",
+  "file": "corpus/raw_mingzhi/明史_卷73.md",
+  "chars": 15887,
+  "status": "ok"
+ },
+ {
+  "group": "raw_mingzhi",
+  "title": "明史/卷74",
+  "site": "source",
+  "file": "corpus/raw_mingzhi/明史_卷74.md",
+  "chars": 23274,
+  "status": "ok"
+ },
+ {
+  "group": "raw_mingzhi",
+  "title": "明史/卷75",
+  "site": "source",
+  "file": "corpus/raw_mingzhi/明史_卷75.md",
+  "chars": 15496,
+  "status": "ok"
+ },
+ {
+  "group": "raw_mingzhi",
+  "title": "明史/卷76",
+  "site": "source",
+  "file": "corpus/raw_mingzhi/明史_卷76.md",
+  "chars": 13662,
+  "status": "ok"
+ }
+]
