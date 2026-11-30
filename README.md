@@ -77,3 +77,13 @@ python3 -m venv .venv && .venv/bin/pip install scrapling markdownify beautifulso
 v1.1 起缺页概念已清零（补入均田制、租庸调制、节度使、鸿胪寺、将作监、君主专制、事业部制），孤兒页 0。
 
 可续：扩抓《通典》职官典卷二十七至卷四十、《文献通考》职官考；补御史台以下台馆（如秘书省、殿中省已收未立条）。补词条请遵守「事实必标出处、不编造、每篇至少两条双链」。
+
+## 改進建議 / Feedback
+
+此倉長期開放改進窗口，舉凡錯漏、功能、用法與文件之議，皆樂於收受：
+
+- **開 Issue**：[使用「改進建議」範本](https://github.com/tmnfjk6m-max/sansheng-liubu-wiki/issues/new?template=improvement.yml)
+- **來信**：tmnfjk6m@icloud.com（飛書帳號統一信箱）
+- **全部專案總覽**：https://tmnfjk6m-max.github.io/project-feedback/
+
+Suggestions and bug reports are welcome via GitHub Issues or email (tmnfjk6m@icloud.com).
